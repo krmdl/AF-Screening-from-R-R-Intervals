@@ -1,0 +1,19 @@
+(a) REFERENCE-v3 kayit sayisi: 8528 {'N': 5076, 'A': 758, 'O': 2415, '~': 279}
+    RECORDS-af: liste uzunlugu 758, secilen 200 kayitta v3 etiketi farkli: 0
+    RECORDS-normal: liste uzunlugu 5076, secilen 200 kayitta v3 etiketi farkli: 0
+    CV: esik 0.0836, test F1 0.747
+    MDR: esik 0.0448, test F1 0.826
+
+(b) Tablo 2, sinif ici bootstrap %95 GA (2000, rng(0); istatistik.py ile ayni cekilisler):
+    CV f1 [0.720, 0.775]  duy [0.970, 1.000]  ozg [0.250, 0.430]
+    MDR f1 [0.780, 0.868]  duy [0.840, 0.950]  ozg [0.630, 0.810]
+
+(c) Test AUC (karar verilemeyen kayit en dusuk skor):
+    CV: 0.727
+    MDR: 0.844
+    CV GA [0.654, 0.801]
+    MDR GA [0.783, 0.901]
+    AUC(MDR)-AUC(CV) = 0.116, GA [0.055, 0.177]
+
+(d) Yalniz CV dogru: 14 (Normal 5 , AF 9 )
+    Yalniz MDR dogru: 43 (Normal 43 , AF 0 )

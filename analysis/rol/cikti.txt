@@ -1,0 +1,14 @@
+[Kontrol, orijinal yon] CV: esik=0.0836, gelistirme F1=0.760, test F1=0.747
+[Kontrol, orijinal yon] MDR: esik=0.0448, gelistirme F1=0.844, test F1=0.826
+[Rol degisimi] CV: esik (test yarisinda secildi)=0.0985, o yarida F1=0.764 | olculen (gelistirme) yarida TP=94 FN=6 FP=56 TN=44 F1=0.752 duyarlilik=0.940 ozgullik=0.440 karar verilemedi=0
+[Rol degisimi] MDR: esik (test yarisinda secildi)=0.0473, o yarida F1=0.834 | olculen (gelistirme) yarida TP=92 FN=8 FP=29 TN=71 F1=0.833 duyarlilik=0.920 ozgullik=0.710 karar verilemedi=0
+[Rol degisimi] F1(MDR)-F1(CV) = 0.081, %95 GA [0.034, 0.129] (2000 tekrar, tohum 0)
+[Hiz] Hiz hesaplanabilen kayit: 399 / 400
+[Hiz] Medyan R-R'ye gore kalp hizi < 40 atim/dk olan kayit sayisi: 1
+etiket         0     1      
+hiz_medyan False False True 
+kume                        
+gelistirme   100   100     0
+test         100    98     1
+[Hiz] medyan hiz min/medyan/maks: 37.5 77.8 214.3
+[Hiz] < 40 olan kayitlar: A01550(37.5)

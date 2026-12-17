@@ -1,0 +1,52 @@
+=== (a) Kalite katmanlari ===
+Katman sinirlari: 0.4508 0.5725 (katman/RAPOR.md: 0.4508 0.5725)
+Test katman sayilari: {'gurultulu': 73, 'temiz': 66, 'orta': 61}
+gelistirme: Spearman(kompozit, hf sirasi) = 0.612; Spearman(kompozit, bw sirasi) = 0.590; Spearman(hf, bw) = -0.240
+test: Spearman(kompozit, hf sirasi) = 0.590; Spearman(kompozit, bw sirasi) = 0.578; Spearman(hf, bw) = -0.283
+Test: yalniz hf ile kurulan katmanin kompozit katmanla ayni oldugu kayit: 99/200
+Test: yalniz bw ile kurulan katmanin kompozit katmanla ayni oldugu kayit: 89/200
+Gosterge medyanlari, sinif (0=Normal, 1=AF):
+                       hf      bw
+kume       etiket                
+gelistirme 0       0.0005  0.0357
+           1       0.0005  0.0175
+test       0       0.0005  0.0323
+           1       0.0006  0.0221
+Test, katman x sinif gosterge medyanlari:
+                      hf      bw
+katman    etiket                
+gurultulu 0       0.0008  0.0532
+          1       0.0010  0.0415
+orta      0       0.0006  0.0160
+          1       0.0006  0.0196
+temiz     0       0.0002  0.0183
+          1       0.0004  0.0069
+Test, katman x sinif sayisi:
+ etiket      0   1
+katman           
+gurultulu  38  35
+orta       31  30
+temiz      31  35
+gelistirme hf: Normal vs AF Mann-Whitney p = 0.094
+gelistirme bw: Normal vs AF Mann-Whitney p = 0.00082
+test hf: Normal vs AF Mann-Whitney p = 0.084
+test bw: Normal vs AF Mann-Whitney p = 0.042
+Esikler: CV 0.0836 MDR 0.0448
+Normal test kayitlari, grup x katman:
+ katman             gurultulu  orta  temiz
+grup                                     
+A: yalniz CV FP           18    14     11
+B: ikisi de FP             9     5      9
+C: yalniz MDR FP           3     2      0
+D: ikisi de dogru          8    10     11
+
+=== (b) Kalp hizi, 40-200 atim/dk ===
+Hiz hesaplanan kayit: 399 / 400
+< 40 atim/dk: 1 kayit: [('A01550', 'AF', 'test', 37.5)]
+> 200 atim/dk: 1 kayit: [('A01325', 'AF', 'test', 214.3)]
+Normal kayitlarda hiz > 150: [('A00117', 'gelistirme', 157.2), ('A00229', 'test', 189.5)]
+
+=== (c) A00229 ===
+sure 30.00 s, tepe 94, RR 93, medyan RR 0.3167 s, hiz 189.5 atim/dk, min/maks RR 0.267/0.503 s
+ilk 20 RR (s): [0.353, 0.32, 0.32, 0.323, 0.317, 0.323, 0.317, 0.317, 0.32, 0.32, 0.317, 0.32, 0.317, 0.32, 0.317, 0.327, 0.32, 0.32, 0.32, 0.32]
+Sekil: sekil_A00229.png

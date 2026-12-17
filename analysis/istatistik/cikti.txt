@@ -1,0 +1,16 @@
+Tekrarli ayrim sayisi: 200
+CV F1=0.747±0.019 duy=0.956±0.048 ozg=0.397±0.053 bel=0.500±0.501
+MDR F1=0.820±0.016 duy=0.896±0.040 ozg=0.711±0.056 bel=0.500±0.501
+fark MDR-CV F1: ort=0.073 std=0.021 medyan=0.072 min=0.024 maks=0.152 %2.5-97.5=[0.039,0.122]
+MDR ustun: 200/200, esit: 0, CV ustun: 0
+Ozgullukte MDR>CV: 200/200; Duyarlilikta MDR>CV: 14/200
+
+Orijinal ayrim (birincil):
+CV esik 0.0835520215389155 gel F1 0.76 test F1/duy/ozg/bel [np.float64(0.747), np.float64(0.99), np.float64(0.34), 1]
+MDR esik 0.04482758620689655 gel F1 0.844 test F1/duy/ozg/bel [np.float64(0.826), np.float64(0.9), np.float64(0.72), 1]
+
+Bootstrap %95 GA (test, 2000 tekrar):
+CV duy nokta=0.990 GA=[0.970,1.000]
+CV ozg nokta=0.340 GA=[0.250,0.430]
+MDR duy nokta=0.900 GA=[0.840,0.950]
+MDR ozg nokta=0.720 GA=[0.630,0.810]
